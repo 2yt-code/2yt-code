@@ -1,72 +1,172 @@
 <div align="center">
 
-<!-- Hero Section -->
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=40&pause=2000&color=0e75b6&center=true&vCenter=true&width=800&lines=Hello,+I'm+2yt;Backend+Developer;Django+%26+Python+Specialist" alt="Typing SVG" />
+# Kasra Jokar
 
-<p>
-  <img src="https://img.shields.io/badge/Focus-Scalable_Backend-blue?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Location-Iran-orange?style=for-the-badge&logo=iran" />
-</p>
+### Backend Developer | Django
 
-<!-- Social Links (Simplified & Clean) -->
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/2yt)
-[![GitHub](https://img.shields.io/badge/GitHub-161B22?style=for-the-badge&logo=github&logoColor=white)](https://github.com/2yt-code)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:2yt.dev.con@gmail.com)
-[![Telegram](https://img.shields.io/badge/Telegram-%2326A5E4.svg?style=for-the-badge&logo=Telegram&logoColor=white)](https://t.me/GKSVGk)
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white)](https://www.instagram.com/2yt_code)
-[![Dev.to](https://img.shields.io/badge/Dev.to-%230A0A0A.svg?style=for-the-badge&logo=devdotto&logoColor=white)](https://dev.to/@2yt_code)
-[![StackOverflow](https://img.shields.io/badge/StackOverflow-%23FE8116.svg?style=for-the-badge&logo=StackOverflow&logoColor=white)](https://stackoverflow.com/users/32859304/2yt)
+<br>
 
-<br/>
+<a href="https://github.com/2yt-code">
+  <img src="https://img.shields.io/github/followers/2yt-code?label=Followers&style=for-the-badge&logo=github&color=0077B5" alt="GitHub Followers"/>
+</a>
+<a href="https://github.com/2yt-code?tab=repositories">
+  <img src="https://img.shields.io/github/stars/2yt-code?affiliations=OWNER&style=for-the-badge&logo=github&color=0077B5" alt="Repository Stars"/>
+</a>
+<img src="https://komarev.com/ghpvc/?username=2yt-code&color=0077B5&style=for-the-badge&label=Profile+Views" alt="Profile Views"/>
 
-<!-- Profile Metrics -->
-![Profile Views](https://komarev.com/ghpvc/?username=2yt-code&color=0e75b6&style=flat-square&label=Profile+Views)
-![Followers](https://img.shields.io/github/followers/2yt-code?color=0e75b6&style=flat-square&logo=github&label=Followers)
+<br><br>
+
+<a href="https://www.linkedin.com/in/kasra-jokar/">
+  <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+</a>
+<a href="mailto:2yt.dev.con@gmail.com">
+  <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+</a>
+<a href="https://t.me/GKSVGk">
+  <img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"/>
+</a>
+<a href="tel:09306861325">
+  <img src="https://img.shields.io/badge/Phone-09306861325-25D366?style=for-the-badge&logo=phone&logoColor=white" alt="Phone"/>
+</a>
+
+<br><br>
+
+<img src="https://img.icons8.com/ios-filled/50/0077B5/marker.png" width="20" height="20" alt="Location icon"/> **Karaj, Iran**
+
+<br>
+
+<img src="https://github-readme-stats.vercel.app/api?username=2yt-code&show_icons=true&hide_border=true&title_color=0077B5&icon_color=0077B5&text_color=333333&bg_color=00000000" alt="Kasra's GitHub Stats"/>
+&nbsp;
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=2yt-code&layout=compact&hide_border=true&title_color=0077B5&text_color=333333&bg_color=00000000" alt="Top Languages"/>
 
 </div>
 
 ---
 
-### 👨‍💻 About Me
-- 🔭 I’m currently working on [**Surgin**](https://github.com/2yt-code/Surgin) — *A powerful web-based music streaming platform featuring OpenAPI documentation and developed using DRF and JWT authentication*
-- 🌱 I’m mastering **Professional Django** and **Docker** for advanced containerization
-- 🎯 Goal: To build secure, scalable, and high-performance backend architectures
-- 📫 Reach me at: [**2yt.dev.con@gmail.com**](mailto:2yt.dev.con@gmail.com)
+## 👋 About Me
+
+I am an ambitious Backend Developer focused on Python and Django, building my experience through practical projects and continuous learning.
+
+I enjoy working on real problems, designing secure backend systems, and turning ideas into useful digital products. I am motivated to improve my engineering skills, grow professionally, and become an active member of the backend development community.
 
 ---
 
-### 🛠 Language and Tools
-<div align="center">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/Django-%23092e20.svg?style=for-the-badge&logo=django&logoColor=white" alt="Django" />
-  <img src="https://img.shields.io/badge/Docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
-  <img src="https://img.shields.io/badge/Git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/Linux-%23FCC624.svg?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
-</div>
+## 🧭 My Focus
+
+- Django REST Framework and professional REST API development
+- Exploring FastAPI and expanding my backend toolkit
+- Building a strong and authentic personal brand
+- Identifying real market problems and developing practical solutions
+- Creating diverse projects to improve through hands-on experience
+- Meeting new people and expanding my professional network
+- Finding an internship at a growth-oriented and ambitious company
+- Improving communication and public speaking skills
+- Connecting with experienced developers and passionate people in backend development
 
 ---
 
+## 🔥 Projects
 
-## 📊 GitHub Stats
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>Surgin</h3>
+      <p>A music streaming service featuring modern technologies and architecture, inspired by Spotify.</p>
+      <p><strong>Built to explore real-world product development.</strong></p>
+      <a href="https://github.com/2yt-code/Surgin/">
+        <img src="https://img.shields.io/badge/View%20Repository-0077B5?style=for-the-badge&logo=github&logoColor=white" alt="Surgin Repository"/>
+      </a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>OrainAuth</h3>
+      <p>A professional and secure authentication system built with Django, with a strong focus on authentication, security, and backend development.</p>
+      <p><strong>My first major project using Django.</strong></p>
+      <a href="https://github.com/2yt-code/OrainAuth">
+        <img src="https://img.shields.io/badge/View%20Repository-0077B5?style=for-the-badge&logo=github&logoColor=white" alt="OrainAuth Repository"/>
+      </a>
+    </td>
+  </tr>
+</table>
+
+---
+
+## 🛠 Technologies & Tools
+
+| Category | Technologies |
+|:---------|:-------------|
+| Programming Language | Python |
+| Frameworks | Django, Django REST Framework |
+| Database | PostgreSQL |
+| ORM | Django ORM |
+| Infrastructure | Docker, Docker Compose |
+| Testing | Django Testing, Pytest |
+| Other | JWT, Git |
+
+---
+
+## 📚 Currently Learning
+
+### 🧩 Full Product Development
+
+I want to understand how to build a complete web application, not only the backend. I am learning about:
+
+- Application security and secure software development
+- Business logic and business requirements
+- Payment gateway integration
+- User interface and user experience (UI/UX)
+- Customer acquisition and marketing strategies
+- Turning a technical project into a real product
+
+### 🗄 PostgreSQL
+
+I am developing a deeper understanding of PostgreSQL, including:
+
+- Database architecture and internal concepts
+- Why PostgreSQL is chosen for different applications
+- When PostgreSQL is appropriate and when it is unnecessary
+- Database optimization, indexing, and query performance
+
+### 🤝 Personal Branding & Networking
+
+- Developing a professional personal brand
+- Building meaningful connections with developers
+- Learning from experienced people in the software engineering community
+- Becoming more active in the backend development community
+
+---
+
+## 🌱 My Goals
+
+- Grow into a more capable and thoughtful Backend Developer
+- Build complete and practical digital products
+- Develop stronger REST API and database design skills
+- Deepen my understanding of Django and explore FastAPI
+- Work in a growth-oriented and ambitious company through an internship
+- Improve public speaking and technical communication
+- Build a respected personal brand based on consistent learning and useful work
+
+---
+
+## 📫 Let's Connect
 
 <div align="center">
 
-  <!-- Dark Mode -->
-  <a href="https://github.com/2yt-code#gh-dark-mode-only">
-    <img width="48%" src="https://github-readme-streak-stats.herokuapp.com/?user=2yt-code&theme=transparent&hide_border=true&date_format=j%20M%20Y&background=0D1117&stroke=4682B4&ring=4682B4&fire=4682B4&currStreakNum=4682B4&currStreakLabel=4682B4&sideNums=4682B4&sideLabels=4682B4&dates=4682B4#gh-dark-mode-only"/>
-    <img width="48%" src="https://github-readme-stats-sigma-five.vercel.app/api?username=2yt-code&show_icons=true&theme=transparent&hide_border=true&icon_color=4682B4&text_color=8E9AAF&bg_color=0D1117&title_color=4682B4#gh-dark-mode-only"/>
-  </a>
+**Kasra Jokar**
 
-  <!-- Light Mode -->
-  <a href="https://github.com/2yt-code#gh-light-mode-only">
-    <img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=2yt-code&theme=default&hide_border=true&date_format=j%20M%20Y&background=ffffff&stroke=1158c7&ring=1158c7&fire=EA4335&currStreakNum=1158c7&currStreakLabel=24292f&sideNums=24292f&sideLabels=57606a&dates=57606a#gh-light-mode-only"/>
-    <img width="49%" src="https://github-readme-stats-sigma-five.vercel.app/api?username=2yt-code&show_icons=true&theme=default&hide_border=true&icon_color=1158c7&text_color=24292f&bg_color=ffffff&title_color=1158c7#gh-light-mode-only"/>
-  </a>
-
+<a href="mailto:2yt.dev.con@gmail.com">
+  <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+</a>
+<a href="https://t.me/GKSVGk">
+  <img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"/>
+</a>
+<a href="https://www.linkedin.com/in/kasra-jokar/">
+  <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+</a>
+<a href="tel:09306861325">
+  <img src="https://img.shields.io/badge/Phone-09306861325-25D366?style=for-the-badge&logo=phone&logoColor=white" alt="Phone"/>
+</a>
 </div>
 
-<br/>
-
 <div align="center">
-  <sub>Made with ❤️ by <b>2yt</b></sub>
+  <sub>Thank you for your time and for reading my explanations</sub>
 </div>
