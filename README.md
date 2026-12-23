@@ -14,7 +14,7 @@
 </a>
 <img src="https://komarev.com/ghpvc/?username=2yt-code&color=0077B5&style=for-the-badge&label=Profile+Views" alt="Profile Views"/>
 
-<br><br>
+<br>
 
 <a href="https://www.linkedin.com/in/kasra-jokar/">
   <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
